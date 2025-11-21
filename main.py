@@ -79,3 +79,11 @@ async def analyze_shoe(image: UploadFile = File(...)):
             status_code=500, 
             detail=f"Gemini API processing failed: {str(e)}"
         )
+        
+@app.get("/")
+def read_root():
+    return {"status": "ok", "message": "Shoe Analyzer API is running."}
+
+@app.get("/analyze-shoe")
+def analyze_shoe_test():
+    return {"message": "Use POST method to send an image file."}
