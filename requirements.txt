@@ -1,0 +1,9 @@
+# Library
+fastapi
+uvicorn
+pillow
+google-genai
+
+# Vercel Build Helper (ช่วยให้ Vercel รัน Python ASGI/FastAPI ได้)
+# @vercel/python จะจัดการการติดตั้งให้ แต่ระบุไว้เพื่อความชัดเจน
+# vercel-python-wsgi
